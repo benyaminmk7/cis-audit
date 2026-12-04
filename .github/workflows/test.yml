@@ -5,9 +5,10 @@ permissions:
 jobs:
   smoke:
     strategy:
+      fail-fast: false
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
-        python: ['3.9', '3.13']
+        os: [windows-latest, ubuntu-24.04, macos-latest]
+        python: ['3.11', '3.13']
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
