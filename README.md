@@ -12,8 +12,10 @@ evidence. Filter to Fail to build the change roadmap. Use **Save review copy**
 to retain your changes before closing the browser. Review copies include local
 PDF paths and asset evidence. Treat them as private.
 
-The private test package includes SHA-256 keyed indexes for the 18 supplied
-PDF editions. Python 3.9+ suffices for those editions. To index additional PDFs,
+The repository includes SHA-256 keyed page references for the 18 supplied
+PDF editions. Python 3.9+ suffices for those editions. Open the source PDF
+link to see the recommendation title and procedure. Optional private indexes
+add the titles inline. To index additional PDFs,
 run the following once on an offline workstation with Poppler's pdftotext on PATH.
 Copy the resulting private-index folder to other workstations using those same
 PDFs. Keep these indexes out of public releases.

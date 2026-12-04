@@ -159,6 +159,7 @@ def main(argv=None):
         if args.pdf and len(matches) != 1:
             raise ValueError("Expected exactly one PDF with the selected filename.")
         files = matches or [choose(files, "Benchmark number: ")]
+    page_map = json.loads((BASE / "benchmark_pages.json").read_text(encoding="utf-8"))
     errors = 0
     for pdf in files:
         fingerprint = digest(pdf)
@@ -166,6 +167,10 @@ def main(argv=None):
         try:
             if cache.exists():
                 rules = json.loads(cache.read_text(encoding="utf-8"))
+            elif fingerprint in page_map and not args.index_only:
+                rules = page_map[fingerprint]
+                for rule in rules:
+                    rule["title"] = "Open recommendation in source PDF"
             else:
                 rules = index_pdf(pdf)
                 args.index_dir.mkdir(parents=True, exist_ok=True)
