@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Benchmark xmlns="http://checklists.nist.gov/xccdf/1.2" id="xccdf_example_benchmark_demo">
+  <title>Example server baseline</title>
+  <version>1.0 (synthetic)</version>
+  <Rule id="xccdf_example_rule_ssh"><title>Restrict SSH access</title><fixtext>Review the allowlist and confirm console access before adjusting SSH policy.</fixtext></Rule>
+  <Rule id="xccdf_example_rule_audit"><title>Confirm log review ownership</title></Rule>
+  <Rule id="xccdf_example_rule_clock"><title>Check time synchronization</title></Rule>
+  <Rule id="xccdf_example_rule_legacy"><title>Review legacy service configuration</title></Rule>
+  <TestResult id="xccdf_example_testresult_demo" end-time="2026-12-04T15:00:00Z">
+    <profile idref="xccdf_example_profile_demo"/><target>example-server</target>
+    <rule-result idref="xccdf_example_rule_audit" severity="medium"><result>notchecked</result></rule-result>
+    <rule-result idref="xccdf_example_rule_ssh" severity="high"><result>fail</result><message>Access allowlist missing.</message></rule-result>
+    <rule-result idref="xccdf_example_rule_clock" severity="low"><result>pass</result></rule-result>
+    <rule-result idref="xccdf_example_rule_legacy" severity="low"><result>notapplicable</result></rule-result>
+    <score system="urn:xccdf:scoring:default" maximum="100">50</score>
+  </TestResult>
+</Benchmark>
