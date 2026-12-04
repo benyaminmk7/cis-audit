@@ -1,0 +1,82 @@
+# CIS Audit
+
+Run a supported scanner, preserve its benchmark score, and generate a searchable offline HTML report and structured JSON from one Python entry point. Python 3.9 or later. The script has no Python package dependencies.
+
+## Try the report
+
+```sh
+python3 cis_audit.py import examples/sample.xml --out reports/demo
+```
+
+On Windows, use `py -3` in place of `python3`. Open `reports/demo/report.html`. The example is synthetic and demonstrates a failed check, an unresolved check, a pass, and a rule outside scope.
+
+## Audit a real system
+
+| Target | Assessment path | Remediation |
+| --- | --- | --- |
+| Windows 10, Windows 11, Windows Server | Use a CIS-CAT Pro build and benchmark matching edition, release and role. The script launches interactive assessment on Windows; importing ARF also works. | Review report guidance and apply approved policy through the responsible GPO, Intune, or local policy owner. |
+| Ubuntu 22.04 or 24.04 LTS | Use Canonical USG and import XML, or scan using OpenSCAP with compatible content. | OpenSCAP can generate a reviewable Bash plan for failed rules with fixes. For USG-owned content, use Canonical’s tailored fix workflow. |
+| Other Linux distros | Use compatible OpenSCAP content for the exact distribution and release, or import an assessor export. | Same OpenSCAP workflow when compatible Bash fixes exist. |
+| macOS, appliances, cloud, applications, and other targets | Assess with a platform-appropriate tool. Import results when that tool exports XCCDF 1.1 or 1.2 TestResult XML, including ARF. | Follow the platform owner's change workflow. |
+
+### Windows 10
+
+From an elevated terminal, use a trusted Windows CIS-CAT Pro Assessor package containing `Assessor-CLI.bat`. Select the matching Windows 10 benchmark and profile in its menu.
+
+```powershell
+py -3 .\cis_audit.py scan-windows --assessor-dir 'C:\Tools\CIS-CAT' --out .\reports\win10
+```
+
+If you use the CIS-CAT GUI or a different Assessor workflow, export the ARF XML and import it directly.
+
+```powershell
+py -3 .\cis_audit.py import 'C:\Assessments\win10-arf.xml' --out .\reports\win10-import
+```
+
+For domain-managed hosts, check policy precedence before changing a setting. Use `gpresult /h gpresult.html` to identify the applied policies, pilot changes in a test OU, and verify domain sign-in, remote access, and applications after policy refresh. Back up the affected GPO before editing. Pro requires SecureSuite membership. Confirm the benchmark and profile available in your entitled package.
+
+### Ubuntu 22.04 or 24.04 with USG
+
+Install [Canonical USG and the appropriate benchmark package](https://documentation.ubuntu.com/security/compliance/usg/). Choose Server or Workstation and the intended level. The XML report is written under `/var/lib/usg/`.
+
+```sh
+sudo usg audit cis_level1_server
+sudo python3 cis_audit.py import /var/lib/usg/RESULT.xml --out reports/ubuntu
+```
+
+Replace `RESULT.xml` with the actual file identified by USG. Compare the report’s benchmark version to the PDF you intend to use. Canonical’s content package and the latest CIS PDF can differ in version.
+
+### Linux with OpenSCAP
+
+Install your distribution’s OpenSCAP scanner package. Get trusted, compatible SCAP content for your release. Use `oscap info /path/to/benchmark-ds.xml` to find the complete profile ID. Use a trusted local clone and private output path when running elevated.
+
+```sh
+sudo python3 cis_audit.py scan --content /path/to/benchmark-ds.xml \
+  --profile PROFILE_ID --out reports/linux
+```
+
+The scan is read-only with respect to hardening settings. Add `--tailoring approved-tailoring.xml` for a local tailoring file. For an interactive remediation review, add `--review-fixes` to a fresh scan with a new output directory. The script displays likely impact areas, asks whether to generate the plan, and waits for typed approval tied to its SHA-256 digest before running the Bash bytes reviewed. It saves a fresh assessment under `after/` if execution returns, including on a nonzero Bash exit. A timeout or interruption can leave partial changes. Use a test host, snapshot or approved backups, a maintenance window, and working console access. Rollback is specific to the plan and host.
+
+Generated fixes may include several changes or omit controls without a Bash fix. Review the actual script and compare it with the failed rule IDs. SSH restrictions can affect admin access, firewall changes can affect monitoring and traffic, and mount or authentication changes can affect service startup. Imported results can describe another host and only generate reports.
+
+## Score and coverage
+
+- **Scanner-reported score** preserves every scoring model, value, and maximum supplied in the result.
+- **Evaluated pass rate** is `(pass + fixed) / (pass + fixed + fail)`. It is an unweighted percentage of result rows.
+- **Result coverage** is `(pass + fixed + fail) / (all rows − notselected − notapplicable)`. Result instances are counted individually. If the denominator is zero the metric is unavailable.
+- Compare the selected profile’s recommendation list with the report by **benchmark version, profile, and rule ID**. Track missing and manual recommendations separately, record dated evidence and exceptions, and have the owner review applicability. A complete checklist includes controls absent from the scan result and controls a person must verify.
+- For an import containing multiple distinct result IDs, select one with `--result-id ID`. Reports and raw evidence can contain hostnames and sensitive configuration data. Keep them out of commits and control access to their output directories. Exit code 0 means a report was produced successfully, while the report contains the compliance outcome.
+
+## Content and licensing
+
+CIS publishes a [benchmark catalog](https://portal.cisecurity.org/benchmarks) covering operating systems, network devices, cloud services, databases, and applications. Obtain benchmark documents and machine-readable assessment content under the relevant [CIS terms](https://www.cisecurity.org/terms-of-use-for-non-member-cis-products) or your membership agreement. A PDF is the reference checklist. Automated scoring requires an assessment engine and checks for the target profile. This repository ships original code and a synthetic fixture. The code is Apache-2.0. Third-party content retains its own licensing.
+
+## Development
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+CI runs the parser and report tests plus a CLI smoke test on Windows, Linux, and macOS. Live assessment adapters require separately installed vendor tooling and suitable content. See [CIS-CAT CLI documentation](https://ciscat-assessor.docs.cisecurity.org/en/latest/CLI/) and the [OpenSCAP manual](https://static.open-scap.org/openscap-1.3/oscap_user_manual.html).
+
+To publish the included Git history after authenticating with GitHub CLI, run `gh repo create cis-audit --private --source . --remote origin --push` from the repository root.
