@@ -134,3 +134,9 @@ python3 -m unittest discover -s tests -v
 CI runs the parser and report tests plus a CLI smoke test on Windows, Linux, and macOS. Live assessment adapters require separately installed vendor tooling and suitable content. See [CIS-CAT CLI documentation](https://ciscat-assessor.docs.cisecurity.org/en/latest/CLI/) and the [OpenSCAP manual](https://static.open-scap.org/openscap-1.3/oscap_user_manual.html).
 
 To publish the included Git history after authenticating with GitHub CLI, run `gh repo create cis-audit --private --source . --remote origin --push` from the repository root.
+
+## Cisco IOS XE management assessment
+
+Run `python cisco_audit.py --ssh auditor@switch.example.org` from the management network using a read-only account. The system OpenSSH client must already trust the verified switch host key and have a working default identity or agent key. Collection runs only `show version`, `show ip ssh`, and `show ip http server status`. It requires no Internet access. For a fully disconnected review, save these three outputs from one device into a UTF-8 text file and run `python cisco_audit.py --evidence switch.txt`. The HTML and JSON report include SSH protocol and plain HTTP status, remediation considerations, and the IOS XE release for manual advisory review. This collector has been tested against synthetic transcripts. IOS XR, NX-OS, and ASA need separate collectors.
+
+The attached project's release inventory is indexed in `benchmark-scope.csv`. Each row identifies a requested release. Recommendation-level coverage remains unverified until the profile inventory, implemented checks, and target evidence have been reconciled.

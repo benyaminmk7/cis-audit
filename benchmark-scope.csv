@@ -1,0 +1,504 @@
+Catalog section,Benchmark release,Recommendation coverage
+AI,CIS MCP Server Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+AI,CIS MCP Server Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+OPNsense,CIS OPNsense Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Alibaba Cloud,CIS Alibaba Cloud Foundation Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Amazon Web Services,CIS Amazon Web Services Foundations Benchmark v7.1.0,Inventory only; exact profile coverage unverified
+Amazon Web Services,CIS AWS Compute Services Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Amazon Web Services,CIS AWS Database Services Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Amazon Web Services,CIS AWS End User Compute Services Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Amazon Web Services,CIS AWS Storage Services Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+DigitalOcean,CIS DigitalOcean Foundations Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+DigitalOcean,CIS DigitalOcean Services Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Google Cloud Computing Platform,CIS Google Cloud Platform Foundation Benchmark v5.0.1,Inventory only; exact profile coverage unverified
+Google Cloud Computing Platform,CIS Google Container-Optimized OS Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Google Workspace,CIS Google Workspace Foundations Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+Google Workspace,CIS Google Workspace Foundations Benchmark v1.4.1,Inventory only; exact profile coverage unverified
+IBM Cloud Foundations,CIS IBM Cloud Foundations Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft 365,CIS Microsoft 365 Foundations Benchmark v7.0.0,Inventory only; exact profile coverage unverified
+Microsoft Azure,CIS Microsoft Azure AI & ML Services Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Azure,CIS Microsoft Azure Compute Services Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Microsoft Azure,CIS Microsoft Azure Database Services Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Microsoft Azure,CIS Microsoft Azure Foundations Benchmark v7.0.0,Inventory only; exact profile coverage unverified
+Microsoft Azure,CIS Microsoft Azure Storage Services Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Dynamics 365 Power Platform,CIS Microsoft Dynamics 365 Power Platform v1.0.1,Inventory only; exact profile coverage unverified
+Oracle Cloud,CIS Oracle Cloud Infrastructure Foundations Benchmark v3.1.2,Inventory only; exact profile coverage unverified
+Oracle Cloud,CIS Oracle SaaS Cloud Applications Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Snowflake,CIS Snowflake Foundations Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Tencent Cloud,CIS Tencent Cloud Enterprise Foundation Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Tencent Cloud,CIS Tencent Cloud Foundation Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Alibaba Cloud Linux Linux,CIS Alibaba Cloud Linux 3 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Alibaba Cloud Linux Linux,CIS Aliyun Linux 2 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+AlmaLinux OS Linux,CIS AlmaLinux OS 10 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+AlmaLinux OS Linux,CIS AlmaLinux OS 8 Benchmark v4.0.1,Inventory only; exact profile coverage unverified
+AlmaLinux OS Linux,CIS AlmaLinux OS 9 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux 2 Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux 2 STIG Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux 2 STIG Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux 2014.09 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux 2014.09-2015.03 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux 2023 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Amazon Linux Linux,CIS Amazon Linux Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 12.0 Monterey Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 12.0 Monterey Cloud-tailored Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 13.0 Ventura Benchmark v3.1.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 13.0 Ventura Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 13.0 Ventura Cloud-tailored Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 14.0 Sonoma Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 15.0 Sequoia Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 15.0 Sequoia Cloud-tailored Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 26 Tahoe Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Apple macOS UNIX,CIS Apple macOS 27 Golden Gate Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Azure Linux Linux,CIS AKS Optimized Azure Linux 2 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Azure Linux Linux,CIS AKS Optimized Azure Linux 3 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Azure Linux Linux,CIS Azure Container Linux Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Azure Linux Linux,CIS Azure Linux 4 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Bottlerocket Linux,CIS Bottlerocket Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 10 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 10 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 11 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 11 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 11 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 12 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 13 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Debian Linux Linux,CIS Debian Linux 9 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+FreeBSD UNIX,CIS FreeBSD 14 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Google ChromeOS Linux,CIS Google ChromeOS Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Google ChromeOS Linux,CIS Google ChromeOS Benchmark v1.2.1,Inventory only; exact profile coverage unverified
+IBM AIX UNIX,CIS IBM AIX 7 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+IBM i IBM,CIS IBM i V7R2M0 Benchmark v1.0.2,Inventory only; exact profile coverage unverified
+IBM i IBM,CIS IBM i V7R3M0 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+IBM i IBM,CIS IBM i V7R4M0 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+IBM i IBM,CIS IBM i V7R4M0 Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+IBM i IBM,CIS IBM i V7R5M0 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+IBM i IBM,CIS IBM i V7R5M0 Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+IBM Z System IBM,CIS IBM CICS Transaction Server 6.1 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+IBM Z System IBM,CIS IBM Db2 13 for z/OS Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+IBM Z System IBM,CIS IBM z/OS V2R5 with RACF Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+IBM Z System IBM,CIS IBM z/OS VR5 2with RACF Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+IBM Z System IBM,CIS IBM z/OS with RACF Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+IBM Z System IBM,CIS RHEL8 on IBM Z Linux Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Linux Mint Linux,CIS Linux Mint 22 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+LXD Linux,CIS Ubuntu 18.04 LXD Container Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+LXD Linux,CIS Ubuntu Linux 18.04 LXD Host Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Intune for Microsoft Windows Microsoft Windows,CIS Microsoft Intune for Edge Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Intune for Microsoft Windows Microsoft Windows,CIS Microsoft Intune for Microsoft Defender Antivirus Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Intune for Microsoft Windows Microsoft Windows,CIS Microsoft Intune for Microsoft Defender Antivirus Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Microsoft Intune for Microsoft Windows Microsoft Windows,CIS Microsoft Intune for Office Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Intune for Microsoft Windows Microsoft Windows,CIS Microsoft Intune for Windows 10 Benchmark v5.0.0,Inventory only; exact profile coverage unverified
+Microsoft Intune for Microsoft Windows Microsoft Windows,CIS Microsoft Intune for Windows 11 Benchmark v5.0.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Defender Antivirus Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 EMS Gateway Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Enterprise Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Enterprise Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Enterprise Release 1511 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Enterprise Release 1607 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Enterprise Release 1703 Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Enterprise RTM (Release 1507) Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Stand-alone Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 10 Stand-alone Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 11 Enterprise Benchmark v5.1.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 11 Stand-alone Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 11 Stand-alone Benchmark v5.0.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 7 Workstation Benchmark v3.2.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 8 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows 8.1 Workstation Benchmark v2.4.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Desktop Microsoft Windows,CIS Microsoft Windows XP Benchmark v3.1.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS \* Microsoft Windows Server 2012 R2 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Azure Compute Microsoft Windows Server 2019 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2003 Benchmark v3.1.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2008 (non-R2) Benchmark v3.3.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2008 (non-R2) Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2008 R2 Benchmark v3.2.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2008 R2 Benchmark v3.3.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 (non-R2) Benchmark v2.4.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 (non-R2) Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 (non-R2) Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.2.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.3.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.4.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.5.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.6.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2012 R2 Benchmark v2.2.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2016 Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2016 STIG Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2019 Benchmark v5.0.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2019 Stand-alone v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2019 Stand-alone v4.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2019 STIG Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2022 Benchmark v5.1.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2022 Stand-alone Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2022 Stand-alone Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2022 STIG Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2022 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2025 Benchmark v2.1.1,Inventory only; exact profile coverage unverified
+Microsoft Windows Server Microsoft Windows,CIS Microsoft Windows Server 2025 Stand-alone v2.0.0,Inventory only; exact profile coverage unverified
+Oracle Linux Linux,CIS Oracle Linux 10 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Oracle Linux Linux,CIS Oracle Linux 6 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Oracle Linux Linux,CIS Oracle Linux 7 Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+Oracle Linux Linux,CIS Oracle Linux 8 Benchmark v4.0.1,Inventory only; exact profile coverage unverified
+Oracle Linux Linux,CIS Oracle Linux 9 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+Oracle Solaris UNIX,CIS Oracle Solaris 11 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Oracle Solaris UNIX,CIS Oracle Solaris 11.1 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Oracle Solaris UNIX,CIS Oracle Solaris 11.4 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Red Hat Enterprise Linux Linux,CIS Red Hat Enterprise Linux 10 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Red Hat Enterprise Linux Linux,CIS Red Hat Enterprise Linux 8 Benchmark v4.0.1,Inventory only; exact profile coverage unverified
+Red Hat Enterprise Linux Linux,CIS Red Hat Enterprise Linux 8 STIG Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Red Hat Enterprise Linux Linux,CIS Red Hat Enterprise Linux 9 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+Red Hat Enterprise Linux Linux,CIS Red Hat Enterprise Linux 9 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Robot Operating System (ROS) Linux,CIS ROS Melodic Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Rocky Linux Linux,CIS Rocky Linux 10 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Rocky Linux Linux,CIS Rocky Linux 8 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+Rocky Linux Linux,CIS Rocky Linux 9 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 11 Benchmark v2.1.1,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 12 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 12 Benchmark v3.2.0,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 12 Benchmark v3.1.0,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 12 Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 12 Benchmark v3.2.1,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 15 Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise 16 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+SUSE Linux Enterprise Server Linux,CIS SUSE Linux Enterprise Server 12 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Talos Linux Linux,CIS Talos Linux Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+TencentOS Linux,CIS TencentOS Linux 4 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu 12.04 LTS Server Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 14.04 LTS Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 16.04 LTS Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 18.04 LTS Benchmark v2.2.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 18.04 LTS Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 20.04 LTS Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 20.04 LTS STIG Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 22.04 LTS Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 22.04 LTS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 24.04 LTS Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 24.04 LTS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Ubuntu Linux Linux,CIS Ubuntu Linux 26.04 LTS Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Wind River eLxr Linux Linux,CIS Wind River eLxr 12 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 3.11 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 4.0 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 4.0 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 4.0 Benchmark v1.3.1,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 4.1 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 4.1 Benchmark v1.2.1,Inventory only; exact profile coverage unverified
+Apache Cassandra Database Server,CIS Apache Cassandra 5.0 Benchmark v1.1.1,Inventory only; exact profile coverage unverified
+Apache HTTP Server Web Server,CIS Apache HTTP Server 2.2 Benchmark v3.6.0,Inventory only; exact profile coverage unverified
+Apache HTTP Server Web Server,CIS Apache HTTP Server 2.4 Benchmark v2.3.0,Inventory only; exact profile coverage unverified
+Apache HTTP Server Web Server,CIS Apache HTTP Server 2.4 Benchmark v2.4.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 10 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 10.1 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 7 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 7 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 8 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 8 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 9 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Apache Tomcat Web Server,CIS Apache Tomcat 9 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+BIND DNS Server,CIS ISC BIND DNS Server 9.11 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+BIND DNS Server,CIS ISC BIND DNS Server 9.9 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+CockroachDB Database Server,CIS CockroachDB v25.x Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Docker Virtualization,CIS Docker Benchmark v1.7.0,Inventory only; exact profile coverage unverified
+Docker Virtualization,CIS Docker Benchmark v1.6.0,Inventory only; exact profile coverage unverified
+Docker Virtualization,CIS Docker Benchmark v1.8.0,Inventory only; exact profile coverage unverified
+Docker Virtualization,CIS Docker Benchmark v1.9.0,Inventory only; exact profile coverage unverified
+IBM Db2 Database Server,CIS IBM DB2 10 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+IBM Db2 Database Server,CIS IBM Db2 11 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+IBM Db2 Database Server,CIS IBM Db2 12.1 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+IBM Db2 Database Server,CIS IBM DB2 9 Benchmark v3.0.1,Inventory only; exact profile coverage unverified
+IBM Db2 Database Server,CIS IBM DB2 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+IBM WebSphere Web Server,CIS IBM WebSphere Liberty Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Amazon Elastic Kubernetes Service (EKS) Auto Mode Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Amazon Elastic Kubernetes Service (EKS) Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Azure Kubernetes Service (AKS) Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Azure Kubernetes Service Automatic (AKS Automatic) Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Google Kubernetes Engine (GKE) Autopilot Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Google Kubernetes Engine (GKE) Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Kubernetes Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Kubernetes Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Kubernetes Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Kubernetes Benchmark v1.12.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Kubernetes Benchmark v1.11.1,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Kubernetes Benchmark v1.11.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Oracle Cloud Infrastructure Container Engine for Kubernetes(OKE) Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Red Hat OpenShift Container Platform Benchmark v1.6.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Red Hat OpenShift Container Platform Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Red Hat OpenShift Container Platform Benchmark v1.9.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Red Hat OpenShift Container Platform Benchmark v1.8.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Red Hat OpenShift Container Platform Benchmark v1.7.0,Inventory only; exact profile coverage unverified
+Kubernetes Virtualization,CIS Redhat OpenShift Virtual Machine Extension Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+MariaDB Database Server,CIS MariaDB 10.11 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+MariaDB Database Server,CIS MariaDB 10.6 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Exchange Server Mail Server,CIS Microsoft Exchange Server 2010 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Exchange Server Mail Server,CIS Microsoft Exchange Server 2010 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Exchange Server Mail Server,CIS Microsoft Exchange Server 2013 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Exchange Server Mail Server,CIS Microsoft Exchange Server 2013 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Exchange Server Mail Server,CIS Microsoft Exchange Server 2016 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Exchange Server Mail Server,CIS Microsoft Exchange Server 2019 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 10 Benchmark v1.2.1,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 7 Benchmark v1.8.0,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 8 Benchmark v1.5.0,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 8 Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 8 Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 8 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 8 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft IIS Web Server,CIS Microsoft IIS 8 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft SharePoint Collaboration Server,CIS Microsoft SharePoint 2016 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft SharePoint Collaboration Server,CIS Microsoft SharePoint 2019 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2008 R2 Benchmark v1.7.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2012 Benchmark v1.5.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2012 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2012 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2012 Benchmark v1.6.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2012 Database Engine Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2014 Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2014 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2014 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2014 Benchmark v1.5.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2016 Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2017 Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2019 Benchmark v1.6.1,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2022 Benchmark v1.3.1,Inventory only; exact profile coverage unverified
+Microsoft SQL Server Database Server,CIS Microsoft SQL Server 2025 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+NGINX Web Server,CIS NGINX Benchmark v3.1.0 (DEU/GER),Inventory only; exact profile coverage unverified
+OceanBase Database Server,CIS OceanBase Enterprise Edition V4 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 11g R2 Benchmark v2.2.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 12c Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 18c Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 19c Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 19c Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 23ai Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database 26ai Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Oracle Database Database Server,CIS Oracle Database Server 11 - 11g R2 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Community Server 5.6 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Community Server 5.7 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Community Server 8.4 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Community Server 9.7 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Enterprise Edition 5.6 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Enterprise Edition 5.7 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Enterprise Edition 8.0 Benchmark v1.5.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Enterprise Edition 8.4 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Oracle MySQL Database Server,CIS Oracle MySQL Enterprise Edition 9.7 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 10 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 11 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 12 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 12 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 13 Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 14 Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 15 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 16 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 17 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 18 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 9.5 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+PostgreSQL Database Server,CIS PostgreSQL 9.6 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+SingleStore Database Server,CIS SingleStore 8 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Tencent DB Database Server,CIS Tencent TDSQL 10.3.22 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 5.1 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 5.5 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 6.5 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 6.7 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 6.7 Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 7.0 Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 7.0 Benchmark v1.5.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 7.0 Benchmark v1.6.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 8.0 Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 8.0 Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+VMware Virtualization,CIS VMware ESXi 9.0 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+YugabyteDB Database Server,CIS YugabyteDB Benchmark v2.0.1,Inventory only; exact profile coverage unverified
+Apple iOS,CIS Apple iOS 26 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Apple iOS,CIS Apple iOS 27 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Apple iOS,CIS Apple iPadOS 26 Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Apple iOS,CIS Apple iPadOS 27 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Google Android,CIS Google Android Benchmark v1.5.0,Inventory only; exact profile coverage unverified
+Google Android,CIS Google Android Benchmark v1.6.0,Inventory only; exact profile coverage unverified
+Arista Networks,CIS Arista EOS benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Check Point Firewall,CIS Check Point Firewall Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco ASA 9.x Firewall Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco Firepower Threat Defense Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco Firewall Benchmark v4.1.0,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco IOS XE 16.x Benchmark v2.2.0,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco IOS XE 17.x Benchmark v2.2.1,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco IOS XE 17.x Benchmark v2.2.2,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco IOS XR 7.x Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco NX-OS Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Cisco,CIS Cisco NX-OS Benchmark v1.2.1,Inventory only; exact profile coverage unverified
+Extreme Networks,CIS ExtremeNetworks-SLX-OS-20.X.X Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+F5,CIS F5 Networks Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Fortinet,CIS Fortigate 7.0.x Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Fortinet,CIS Fortigate 7.0.x Benchmark v1.3.0,Inventory only; exact profile coverage unverified
+Fortinet,CIS Fortigate 7.0.x Benchmark v1.4.0,Inventory only; exact profile coverage unverified
+Fortinet,CIS Fortigate 7.0.x Benchmark v1.4.1,Inventory only; exact profile coverage unverified
+Fortinet,CIS FortiGate 7.4.x Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Fortinet,CIS FortiGate 7.4.x Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+HPE Aruba Networking,CIS HPE Aruba Networking CX Switch Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+HPE Aruba Networking,CIS HPE Aruba Networking CX Switch Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Juniper,CIS Juniper OS Benchmark v2.1.0,Inventory only; exact profile coverage unverified
+Palo Alto Networks,CIS Palo Alto Firewall 10 Benchmark FINAL RELEASE v1.3.0,Inventory only; exact profile coverage unverified
+Palo Alto Networks,CIS Palo Alto Firewall 11 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Palo Alto Networks,CIS Palo Alto Firewall 11 Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Palo Alto Networks,CIS Palo Alto Firewall 11 Benchmark v1.2.1,Inventory only; exact profile coverage unverified
+pfSense Firewall,CIS pfSense Firewall Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+pfSense Firewall,CIS pfSense Firewall Benchmark v1.1.1,Inventory only; exact profile coverage unverified
+Sophos,CIS Sophos Firewall v21 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Sophos,CIS Sophos Firewall v22 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Versa Networks,CIS Versa OS Ubuntu 18.04 LTS Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Versa Networks,CIS Versa OS Ubuntu 22.04 LTS Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Amazon Linux 2023 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Apache Server 2.4 Windows Server STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Apache Tomcat Application Server 9 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Apple iOS/iPadOS 18 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Apple macOS 14 (Sonoma) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Apple macOS 15 (Sequoia) STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Apple macOS 26 Tahoe STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Arista MLS EOS 4.X L2S STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Arista MLS EOS 4.X NDM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Arista MLS EOS 4.X Router STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS BIND 9.x STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco ACI Layer 2 Switch STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco ACI NDM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco ACI Router STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS Router NDM STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS Router RTR STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS Switch L2S STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS Switch NDM STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS Switch RTR STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS XE Router RTR STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS XE Switch L2S STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco IOS XE Switch RTR STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco NX OS Switch L2S STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco NX OS Switch NDM STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cisco NX OS Switch RTR STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Cloud Linux AlmaLinux OS 9 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Dragos Platform 2.x STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Forescout Network Access Control STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Forescout Network Device Management STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Google Android 13 COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Google Android 13 COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Google Android 14 COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Google Android 14 COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Google Android 15 COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Google Android 15 COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Honeywell Android 13 COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Honeywell Android 13 COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS IBM WebSphere Liberty Server STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS IBM z/OS ACF2 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS IBM z/OS RACF STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS IBM z/OS TSS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS IBM zSecure Suite STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Infoblox 8.x DNS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Juniper Router NDM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Juniper Router RTR STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Juniper SRX Services Gateway ALG STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Juniper SRX Services Gateway VPN STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Juniper SRX SG IDPS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Juniper SRX SG NDM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Kubernetes STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS MariaDB Enterprise 10.x STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft DotNet Framework 4.0 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Entra ID STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Exchange 2016 Edge Transport Server STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Exchange 2016 Mailbox Server STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Exchange 2019 Edge Server STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Exchange 2019 Mailbox Server STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Intune MDM Service Desktop & Mobile STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Office 365 ProPlus STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Office 365 ProPlus STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Office System 2016 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft SQL Server 2022 Database STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft SQL Server 2022 Instance STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows 10 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows 11 STIG Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows Server 2016 STIG Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows Server 2019 STIG Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows Server 2022 STIG Benchmark v4.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows Server 2025 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Microsoft Windows Server Domain Name System (DNS) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Motorola Solutions Android 13 COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Motorola Solutions Android 13 COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Mozilla Firefox STIG Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS MS SQL Server 2016 Database STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS MS SQL Server 2016 Instance STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Okta Identity as a Service (IDaaS) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Oracle Database 12c STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Oracle Linux 7 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Oracle Linux 8 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Palo Alto Networks ALG STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Palo Alto Networks IDPS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Palo Alto Networks NDM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Palo Alto Networks Prisma Cloud Compute STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Red Hat Enterprise Linux 10 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Samsung Android 15 BYOAD STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Samsung Android OS 13 with Knox 3.x COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Samsung Android OS 13 with Knox 3.x COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Samsung Android OS 14 with Knox 3.x STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Samsung Android OS 15 with Knox 3.x COBO STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Samsung Android OS 15 with Knox 3.x COPE STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Solaris 11 SPARC STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Solaris 11 X86 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS SUSE Linux Enterprise Server 15 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Tanium 7.x Application on TanOS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Tanium 7.x Operating System on TanOS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Tanium 7.x STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware NSX 4.x Distributed Firewall STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware NSX 4.x Manager NDM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware NSX 4.x Tier-0 Gateway Firewall STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware NSX 4.x Tier-0 Gateway Router STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware NSX 4.x Tier-1 Gateway Firewall STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware NSX 4.x Tier-1 Gateway Router STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 ESXi STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 VAMI STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance EAM STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance Lookup Service STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance Perfcharts STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance Photon OS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance PostgreSQL STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance RhttpProxy STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance STS STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter Appliance UI STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 vCenter STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 7.0 Virtual Machine STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 ESXi STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance Envoy STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance ESX Agent Manager (EAM) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance Lookup Service STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance Management Interface (VAMI) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance Perfcharts STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance Photon OS 4.0 STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance PostgreSQL STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance Secure Token Service (STS) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter Appliance User Interface (UI) STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 vCenter STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS VMware vSphere 8.0 Virtual Machine STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+DISA STIG,CIS Xylok Security Suite 20.x STIG Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Everpure,CIS Everpure FlashArray Purity 6.9.x Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Everpure,CIS Everpure FlashBlade Purity 4.5.x Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Google Chrome Web Browser,CIS Google Chrome Benchmark v3.0.0,Inventory only; exact profile coverage unverified
+Google Chrome Web Browser,CIS Google Chrome Browser Cloud Management Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Google Chrome Web Browser,CIS Google Chrome Enterprise Core Browser Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Google Chrome Web Browser,CIS Google Chrome Enterprise Core Browser Benchmark v1.1.1,Inventory only; exact profile coverage unverified
+Google Chrome Web Browser,CIS Google Chrome Group Policy Benchmark v1.1.1,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office 2013 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office 2016 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office Enterprise Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office Excel 2016 Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office Outlook 2013 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office Outlook 2016 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office Word 2013 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Office Productivity Software,CIS Microsoft Office Word 2016 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Web Browser Web Browser,CIS Microsoft Edge Benchmark v5.0.0,Inventory only; exact profile coverage unverified
+Microsoft Web Browser Web Browser,CIS Microsoft Edge Benchmark v5.0.1,Inventory only; exact profile coverage unverified
+Microsoft Web Browser Web Browser,CIS Microsoft Internet Explorer 10 Benchmark v1.1.0,Inventory only; exact profile coverage unverified
+Microsoft Web Browser Web Browser,CIS Microsoft Internet Explorer 10 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Web Browser Web Browser,CIS Microsoft Internet Explorer 11 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Microsoft Web Browser Web Browser,CIS Microsoft Internet Explorer 9 Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Mozilla Firefox Web Browser,CIS Mozilla Firefox 102 ESR Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Mozilla Firefox Web Browser,CIS Mozilla Firefox 38 ESR Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Mozilla Firefox Web Browser,CIS Mozilla Firefox ESR GPO Benchmark v1.0.0,Inventory only; exact profile coverage unverified
+Safari Browser Web Browser,CIS macOS Safari Benchmark v2.0.0,Inventory only; exact profile coverage unverified
+Software Supply Chain Security,CIS GitHub Benchmark v1.2.0,Inventory only; exact profile coverage unverified
+Software Supply Chain Security,CIS GitHub Benchmark v1.2.1,Inventory only; exact profile coverage unverified
+Software Supply Chain Security,CIS GitLab Benchmark v1.0.1,Inventory only; exact profile coverage unverified
+Visual Studio,CIS Visual Studio Code GPO Benchmark v1.0.0,Inventory only; exact profile coverage unverified
