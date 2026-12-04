@@ -2,20 +2,47 @@
 
 Run a supported scanner, preserve its benchmark score, and generate a searchable offline HTML report and structured JSON from one Python entry point. Python 3.9 or later. The script has no Python package dependencies.
 
+## Offline audit
+
+The repository and Python 3.9+ are sufficient to run the local baseline.
+No scanner download, cloud service, account, Python package, or internet access
+is needed after obtaining the repository. Runs read-only by default.
+
+```sh
+python3 cis_audit.py audit --out reports/local
+```
+
+On Windows, use `py -3 .\cis_audit.py audit --out .\reports\local`, or
+double-click `Start-Windows.cmd` to open the report and optionally review fixes.
+To open the report on macOS or Linux, add `--open`. The report and JSON
+stay on the audited device. An unavailable setting is shown as unresolved.
+
+| Local baseline | Coverage in this release |
+| --- | --- |
+| Windows | 16 configured or effective settings covering firewall profiles, Defender, SMB, credential storage, BitLocker, TPM, and Secure Boot. |
+| Linux | 10 runtime kernel, network, and shadow-file permission checks. |
+| macOS | 4 checks for FileVault, System Integrity Protection, Gatekeeper, and the application firewall. |
+
+These are original hardening checks. The pass rate reflects those checks.
+A complete CIS-profile audit, installed-app audits, and appliances require
+additional assessment content and collectors. Controls that need human
+judgment remain manual. Some local Windows reads need administrator
+privileges. Run a read-only audit elevated if needed to fill those gaps.
+
 ## Quick start on Windows
 
 Install Python 3.9 or later, open this folder, and double-click **Start-Windows.cmd**.
 The local baseline opens a report in your browser and saves it under
-`%USERPROFILE%\cis-audit-reports`. It checks three explicit registry settings
+`%USERPROFILE%\cis-audit-reports`. It runs the Windows baseline above. Three explicit registry settings
 for SMB guest authentication, WDigest credentials, and saved Remote Desktop
-passwords. Missing values remain unresolved because effective defaults can
+passwords are eligible for guided remediation. Missing values remain unresolved because effective defaults can
 differ by Windows release. This baseline has no CIS score.
 
 Choose whether to review changes after the report opens. The script displays
 the value and likely impact before asking for each approval. An administrator
 prompt follows only when a change is selected. The elevated session repeats
 the review, saves the original DWORD or records that it was absent, applies
-the selected values, and generates a new report. Managed or unverified devices
+the selected values, and generates a new report for the three remediable settings. Managed or unverified devices
 require changes through their policy owner. On a local device, use the backups
 in the `after/backups` folder to recover the previous values through your
 approved change process. Before reversing a change, verify it has not since

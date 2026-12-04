@@ -13,6 +13,7 @@ import subprocess
 import sys
 from xml.etree import ElementTree as ET
 
+import offline_audit
 import windows_native
 
 NAMESPACES = {f"{{http://checklists.nist.gov/xccdf/{v}}}" for v in ("1.1", "1.2")}
@@ -298,19 +299,23 @@ def main():
     windows.add_argument("--timeout", type=int, default=1800)
     windows.add_argument("--result-id")
     native = modes.add_parser("windows", help="Run the free native Windows baseline and open the report")
+    local = modes.add_parser("audit", help="Scan Windows, Linux or macOS offline with built-in checks")
+    local.add_argument("--open", action="store_true", help="Open the local report in a browser")
     fix = modes.add_parser("windows-fix", help="Review and apply selected native Windows settings")
     fix.add_argument("rules", nargs="+", choices=list(windows_native.RULES))
-    for mode in (scan, windows, importer, native, fix):
-        mode.add_argument("--out", required=mode is not native, type=Path, help="New report directory")
+    for mode in (scan, windows, importer, native, local, fix):
+        mode.add_argument("--out", required=mode not in (native, local), type=Path, help="New report directory")
     args = parser.parse_args()
     try:
         if args.mode == "windows-fix":
             windows_native.apply(args, save_assessment)
             return 0
-        if args.mode == "windows":
+        if args.mode in ("windows", "audit"):
             import tempfile
             from datetime import datetime
-            report = windows_native.audit()
+            if args.mode == "windows":
+                windows_native.require_windows()
+            report = offline_audit.audit()
             if args.out is None:
                 root = Path.home() / "cis-audit-reports"
                 root.mkdir(exist_ok=True)
@@ -319,12 +324,17 @@ def main():
             else:
                 args.out.mkdir(parents=True, exist_ok=False, mode=0o700)
             save_assessment(report, args.out)
-            try:
-                os.startfile(str((args.out / "report.html").resolve()))
-            except OSError:
-                print("Open the report at the path printed above.")
+            if args.mode == "windows" or args.open:
+                import webbrowser
+                try:
+                    webbrowser.open((args.out / "report.html").resolve().as_uri())
+                except (OSError, webbrowser.Error):
+                    print("Open the report at the path printed above.")
+            if args.mode == "audit":
+                return 0
             candidates = [row["id"] for row in report["findings"]
-                          if row["status"] in ("fail", "notchecked")]
+                          if row["id"] in windows_native.RULES
+                          and row["status"] in ("fail", "notchecked")]
             if candidates and sys.stdin.isatty():
                 print("The report is ready. Review a proposed change for each selected local setting.")
                 if input("Review available changes? [y/N] ").strip().lower() == "y":
