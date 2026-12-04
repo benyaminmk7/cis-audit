@@ -2,6 +2,33 @@
 
 Run a supported scanner, preserve its benchmark score, and generate a searchable offline HTML report and structured JSON from one Python entry point. Python 3.9 or later. The script has no Python package dependencies.
 
+## Quick start on Windows
+
+Install Python 3.9 or later, open this folder, and double-click **Start-Windows.cmd**.
+The local baseline opens a report in your browser and saves it under
+`%USERPROFILE%\cis-audit-reports`. It checks three explicit registry settings
+for SMB guest authentication, WDigest credentials, and saved Remote Desktop
+passwords. Missing values remain unresolved because effective defaults can
+differ by Windows release. This baseline has no CIS score.
+
+Choose whether to review changes after the report opens. The script displays
+the value and likely impact before asking for each approval. An administrator
+prompt follows only when a change is selected. The elevated session repeats
+the review, saves the original DWORD or records that it was absent, applies
+the selected values, and generates a new report. Managed or unverified devices
+require changes through their policy owner. On a local device, use the backups
+in the `after/backups` folder to recover the previous values through your
+approved change process. Before reversing a change, verify it has not since
+been modified by another administrator or policy. To avoid any change, answer
+no when asked to review.
+
+To perform a full Windows CIS benchmark assessment, use the separately
+licensed scanner workflow below or import compatible assessor output. Existing
+free assessment tools include [Wazuh SCA](https://documentation.wazuh.com/current/user-manual/capabilities/sec-config-assessment/available-sca-policies.html)
+for a managed endpoint fleet and OpenSCAP with compatible Linux profiles.
+The source project ships original checks and a synthetic fixture. It does
+not include every vendor benchmark or automatically resolve manual controls.
+
 ## Try the report
 
 ```sh

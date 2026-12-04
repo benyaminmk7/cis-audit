@@ -13,6 +13,8 @@ import subprocess
 import sys
 from xml.etree import ElementTree as ET
 
+import windows_native
+
 NAMESPACES = {f"{{http://checklists.nist.gov/xccdf/{v}}}" for v in ("1.1", "1.2")}
 STATES = ("pass", "fail", "fixed", "error", "unknown", "notchecked", "notapplicable",
           "notselected", "informational")
@@ -131,7 +133,7 @@ def render(report):
     order = {"fail": 0, "error": 1, "unknown": 2, "notchecked": 3}
     for item in sorted(report["findings"], key=lambda r: order.get(r["status"], 4)):
         detail = item["messages"] + item["guidance"]
-        if item["status"] == "fail":
+        if item["status"] in ("fail", "notchecked"):
             detail += ["Potential impact · " + impact for impact in item["impact"]]
         if item["status"] not in ("pass", "fail", "fixed", "notselected", "notapplicable"):
             detail += ["Review the corresponding benchmark recommendation and collect evidence."]
@@ -268,7 +270,10 @@ def remediation(executable, raw, report, args, output):
 
 
 def save_report(raw, result_id, output):
-    report = read_results(raw, result_id)
+    return save_assessment(read_results(raw, result_id), output)
+
+
+def save_assessment(report, output):
     report["summary"] = metrics(report["findings"])
     (output / "report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     (output / "report.html").write_text(render(report), encoding="utf-8")
@@ -292,12 +297,46 @@ def main():
     windows.add_argument("--assessor-dir", required=True, type=Path)
     windows.add_argument("--timeout", type=int, default=1800)
     windows.add_argument("--result-id")
-    for mode in (scan, windows, importer):
-        mode.add_argument("--out", required=True, type=Path, help="New report directory")
+    native = modes.add_parser("windows", help="Run the free native Windows baseline and open the report")
+    fix = modes.add_parser("windows-fix", help="Review and apply selected native Windows settings")
+    fix.add_argument("rules", nargs="+", choices=list(windows_native.RULES))
+    for mode in (scan, windows, importer, native, fix):
+        mode.add_argument("--out", required=mode is not native, type=Path, help="New report directory")
     args = parser.parse_args()
     try:
-        if args.mode != "import" and args.timeout < 1:
+        if args.mode == "windows-fix":
+            windows_native.apply(args, save_assessment)
+            return 0
+        if args.mode == "windows":
+            import tempfile
+            from datetime import datetime
+            report = windows_native.audit()
+            if args.out is None:
+                root = Path.home() / "cis-audit-reports"
+                root.mkdir(exist_ok=True)
+                args.out = Path(tempfile.mkdtemp(prefix=datetime.now().strftime("%Y%m%d-%H%M%S-"),
+                                                dir=root))
+            else:
+                args.out.mkdir(parents=True, exist_ok=False, mode=0o700)
+            save_assessment(report, args.out)
+            try:
+                os.startfile(str((args.out / "report.html").resolve()))
+            except OSError:
+                print("Open the report at the path printed above.")
+            candidates = [row["id"] for row in report["findings"]
+                          if row["status"] in ("fail", "notchecked")]
+            if candidates and sys.stdin.isatty():
+                print("The report is ready. Review a proposed change for each selected local setting.")
+                if input("Review available changes? [y/N] ").strip().lower() == "y":
+                    args.rules = candidates
+                    args.out = args.out / "after"
+                    windows_native.apply(args, save_assessment)
+            return 0
+        if args.mode in ("scan", "scan-windows") and args.timeout < 1:
             raise ValueError("--timeout must be a positive number of seconds.")
+        if args.mode == "scan-windows" and not (args.assessor_dir / "Assessor-CLI.bat").is_file():
+            raise ValueError("CIS-CAT Pro's Assessor-CLI.bat was not found. For the free native "
+                             "Windows baseline, run: py -3 cis_audit.py windows")
         args.out.mkdir(parents=True, exist_ok=False, mode=0o700)
         if args.mode == "import":
             save_report(args.results, args.result_id, args.out)
@@ -318,7 +357,10 @@ def main():
                     return 1 if status else 0
         return 0
     except (ValueError, OSError, ET.ParseError, EOFError, subprocess.SubprocessError) as error:
-        print(f"Error: {error}", file=sys.stderr)
+        if isinstance(error, FileExistsError):
+            print("Choose a new --out directory. Existing reports are kept.", file=sys.stderr)
+        else:
+            print(f"Error: {error}", file=sys.stderr)
         if args.mode == "scan" and args.review_fixes:
             print("If remediation was started, changes may have been partially applied. "
                   "Review the host and run a fresh audit.", file=sys.stderr)
