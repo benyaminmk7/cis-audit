@@ -1,5 +1,45 @@
 # CIS Audit
 
+## Review a local benchmark collection
+
+On Windows open `Review-Benchmarks.cmd`. It searches the current user's Videos/cis
+folder recursively. Choose a PDF and the profile labels required for the asset.
+Level 2 can inherit Level 1. Select both when the benchmark defines inheritance.
+For tenant and switch reviews, enter the tenant or device identifier and use
+read-only evidence collected from that asset. Open the PDF page beside the
+finding, record the observation, then choose Pass, Fail or N/A. A decision needs
+evidence. Filter to Fail to build the change roadmap. Use **Save review copy**
+to retain your changes before closing the browser. Review copies include local
+PDF paths and asset evidence. Treat them as private.
+
+The private test package includes SHA-256 keyed indexes for the 18 supplied
+PDF editions. Python 3.9+ suffices for those editions. To index additional PDFs,
+run the following once on an offline workstation with Poppler's pdftotext on PATH.
+Copy the resulting private-index folder to other workstations using those same
+PDFs. Keep these indexes out of public releases.
+
+```powershell
+py -3 benchmark_review.py "$HOME\Videos\cis" --index-only
+```
+
+On Linux, use `python3 benchmark_review.py /path/to/pdfs --local` for
+read-only file ownership and mode checks on the matching distribution and
+benchmark edition. Each of the four supplied Linux editions has four mapped
+file checks. Other recommendations start pending. Cloud service reviews need
+dated tenant exports or administrator evidence. Local PDF indexing and review
+work without a connection to the service. Changes to live cloud tenants need
+a separate authenticated management connection.
+
+The pass rate is an unweighted review metric. It excludes legacy Not Scored
+rows and rows without a pass/fail decision. Completion and pending counts
+appear alongside it. Authoritative engine scores are available in the existing
+XCCDF import workflow when present in the input. The coverage CSV records
+detected recommendation bodies and source headings. A missing impact heading
+requires site-specific analysis. PDF revisions, layouts and completeness require
+verification against the source before claiming benchmark conformance.
+
+
+
 Run a supported scanner, preserve its benchmark score, and generate a searchable offline HTML report and structured JSON from one Python entry point. Python 3.9 or later. The script has no Python package dependencies.
 
 ## Offline audit

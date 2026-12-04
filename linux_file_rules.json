@@ -1,0 +1,114 @@
+{
+  "04575f5626fe6214a0dc071449a4d582d5cb0978e2ec860d27f7542a58a7b89a": {
+    "os": [
+      "alinux"
+    ],
+    "major": "3",
+    "files": [
+      [
+        "7.1.1",
+        "/etc/passwd",
+        false
+      ],
+      [
+        "7.1.2",
+        "/etc/passwd-",
+        false
+      ],
+      [
+        "7.1.3",
+        "/etc/group",
+        false
+      ],
+      [
+        "7.1.4",
+        "/etc/group-",
+        false
+      ]
+    ]
+  },
+  "03a43ca9119dc03e0127151f928d733b9b6b9ce75c7aa5acf403333dd76cae1d": {
+    "os": [
+      "alinux"
+    ],
+    "major": "2",
+    "files": [
+      [
+        "6.1.2",
+        "/etc/passwd",
+        true
+      ],
+      [
+        "6.1.4",
+        "/etc/group",
+        true
+      ],
+      [
+        "6.1.6",
+        "/etc/passwd-",
+        false
+      ],
+      [
+        "6.1.8",
+        "/etc/group-",
+        false
+      ]
+    ]
+  },
+  "786bc2ffec552db2c4d573679647b81e3d19d1912a97e4886ff04f91f4c566dc": {
+    "os": [
+      "almalinux"
+    ],
+    "major": "10",
+    "files": [
+      [
+        "7.1.1",
+        "/etc/passwd",
+        false
+      ],
+      [
+        "7.1.2",
+        "/etc/passwd-",
+        false
+      ],
+      [
+        "7.1.3",
+        "/etc/group",
+        false
+      ],
+      [
+        "7.1.4",
+        "/etc/group-",
+        false
+      ]
+    ]
+  },
+  "c9eac41ef840cf92b442e5c55b5a97e3befeb6ea6eaee72cc716bfd2562b9469": {
+    "os": [
+      "debian"
+    ],
+    "major": "9",
+    "files": [
+      [
+        "6.1.5",
+        "/etc/passwd",
+        true
+      ],
+      [
+        "6.1.7",
+        "/etc/group",
+        true
+      ],
+      [
+        "6.1.8",
+        "/etc/passwd-",
+        false
+      ],
+      [
+        "6.1.9",
+        "/etc/group-",
+        false
+      ]
+    ]
+  }
+}

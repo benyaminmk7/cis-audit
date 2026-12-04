@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Benchmark evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:40px 24px;max-width:980px;background:#f2f5f4;color:#172d32;font:16px/1.5 system-ui,sans-serif}
+header,article,aside{background:white;border:1px solid #c9d6d3;border-radius:12px;padding:20px;margin-bottom:16px}header{background:#123a40;color:white}header small{overflow-wrap:anywhere}h1,h3,p{margin:0 0 10px}h1{font-size:2rem}label,small{display:block}nav{margin:10px 0}a{color:#056357}
+select,textarea,button{font:inherit;padding:6px;border:1px solid #8da49f;border-radius:5px}textarea{width:100%;min-height:44px;display:block}label{margin-top:8px}button{background:#12574f;color:white;cursor:pointer}output{font-weight:bold;display:block}article[data-status=Fail]{border-left:6px solid #ad452a}
+@media print{body{background:white;padding:0}button,#filterLabel{display:none}textarea{field-sizing:content}article{break-inside:avoid}header{background:white;color:black}}
+</style>
+<header><h1>Benchmark evidence review</h1><p>@@target@@</p><p>@@benchmark@@<br>@@profiles@@</p><small>PDF SHA-256 · @@digest@@</small></header>
+<aside><output id="metrics"></output><p>Review pass rate counts evidenced passes and failures on score-eligible rows. Completion counts evidenced decisions, including justified exclusions. Pending findings leave the assessment incomplete.</p>
+<p>For each failed setting, open its remediation and impact pages. Record the dependencies, recovery steps and verification evidence for this asset. Save a dated copy before and after the change.</p>
+<button id="save">Save review copy</button> <label id="filterLabel">Show <select id="filter"><option>All findings</option><option>Fail</option><option>Pending</option><option>Pass</option><option>N/A</option></select></label></aside>
+<main>@@rows@@</main><script>
+const articles = Array.from(document.querySelectorAll('article'));
+function refresh(){
+  let passed=0, failed=0, done=0, pendingScored=0;
+  for(const row of articles){
+    const evidence=row.querySelector('textarea').value.trim();
+    const status=evidence ? row.querySelector('select').value : 'Pending';
+    row.dataset.status=status;
+    row.hidden=filter.value!=='All findings' && status!==filter.value;
+    if(status!=='Pending') done++;
+    if(row.dataset.scored==='1'){
+      if(status==='Pass') passed++;
+      if(status==='Fail') failed++;
+      if(status==='Pending') pendingScored++;
+    }
+  }
+  const total=passed+failed;
+  metrics.textContent='Review pass rate '+(total?(100*passed/total).toFixed(1)+'%':'unavailable')+
+    ' · '+passed+' passed / '+total+' decided scored rows · '+pendingScored+' scored pending · Completion '+done+' / '+articles.length;
+}
+const filter=document.getElementById('filter'),metrics=document.getElementById('metrics');
+document.addEventListener('change',refresh); document.addEventListener('input',refresh);
+document.getElementById('save').onclick=()=>{
+  const snapshot=document.documentElement.cloneNode(true);
+  snapshot.querySelectorAll('article').forEach((copy,i)=>{
+    const original=articles[i];copy.hidden=false;
+    for(const opt of copy.querySelector('select').options)
+      opt.toggleAttribute('selected',opt.value===original.querySelector('select').value);
+    const notes=original.querySelectorAll('textarea');
+    copy.querySelectorAll('textarea').forEach((box,j)=>box.textContent=notes[j].value);
+  });
+  const a=document.createElement('a');
+  const url=URL.createObjectURL(new Blob(['<!doctype html>\n',snapshot.outerHTML],{type:'text/html'}));
+  a.href=url;a.download='benchmark-review-'+new Date().toISOString().replace(/[:.]/g,'-')+'.html';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+refresh();
+</script></html>
